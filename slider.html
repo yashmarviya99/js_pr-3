@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Slider</title>
+
+  <link rel="stylesheet" href="slider.css">
+</head>
+
+<body>
+
+  <!-- Loading -->
+  <div id="loading">Loading...</div>
+
+  <!-- Counter -->
+  <h2>Counter: <span id="count">0</span></h2>
+
+  <!-- Slider -->
+  <div class="slider-container">
+
+    <div id="slide"></div>
+
+    <button class="btn prev" onclick="prevSlide()">❮</button>
+    <button class="btn next" onclick="nextSlide()">❯</button>
+
+  </div>
+
+  <!-- Dots -->
+  <div class="dots" id="dots"></div>
+
+  <script src="slider.js"></script>
+
+</body>
+</html>
